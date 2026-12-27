@@ -1,3 +1,3 @@
 export const siteConfig = {
-  email: "monir@monirhrabby.com",
+  email: "monirhrabby.personal@gmail.com",
 };
